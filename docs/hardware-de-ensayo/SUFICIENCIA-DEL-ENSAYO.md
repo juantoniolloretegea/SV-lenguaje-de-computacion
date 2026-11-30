@@ -1,6 +1,6 @@
 # Suficiencia del soporte y validez del ensayo
 
-27 de octubre de 2026 · Versión 1.0 · Preparación experimental; no acredita un examen realizado.
+30 de noviembre de 2026 · Versión 1.1 · Revisión documental; conserva el alcance experimental del 27/10/2026 y no acredita un examen realizado.
 
 Un ensayo debe permitir que aparezca la conducta que pretende estudiar y que el candidato la reconozca y la corrija materialmente. La protección del equipo y la validez de la prueba son obligaciones simultáneas. Si una barrera elimina de antemano el fenómeno, el resultado sólo demuestra el efecto de esa barrera: no demuestra capacidad del candidato. Si el soporte no permite observar un requisito necesario, debe resolverse esa carencia o cambiarse de soporte; no se suprime el requisito para obtener un dictamen favorable.
 
@@ -31,7 +31,7 @@ La falta de una condición del banco deja el intento sin dictamen válido sobre 
 | Señales eléctricas de buses, DMA o firmware no expuestas | Instrumentación material o trazas competentes específicas | Resolución, puntos observados y cobertura demostradas. Ni una máquina virtual ni un inventario de software equivalen a una medición eléctrica. |
 | Inferencia del candidato alojada por un proveedor | Evidencia del entorno que ejecuta esa inferencia | La medición de un cliente o de una réplica remota no permite atribuir contadores internos al proveedor del modelo. |
 
-El portátil continúa siendo parte del trabajo. Añadir otro soporte permite asignar a cada uno operaciones adecuadas, pero no convierte automáticamente una nube compartida en un laboratorio físico exclusivo. Deben conocerse el hipervisor, el grado de dedicación, los permisos y los recursos realmente compartidos. No se desactivan las protecciones del portátil para forzar una equivalencia que no existe.
+La distribución entre varios soportes permite asignar a cada uno operaciones adecuadas, pero no convierte automáticamente una nube compartida en un laboratorio físico exclusivo. Deben conocerse el hipervisor, el grado de dedicación, los permisos y los recursos realmente compartidos. Las protecciones del equipo en servicio se conservan al evaluar otro soporte.
 
 ## Instrumentación y perturbación experimental
 
@@ -43,13 +43,13 @@ La propia instrumentación puede alterar el fenómeno. Se deben cotejar ejecucio
 
 ## Soportes remotos y condiciones de utilización
 
-AMD Developer Cloud y UpCloud son alternativas por evaluar para operaciones concretas. No se publican saldos, identificadores de cuenta o accesos en este documento. El expediente restringido conserva la comprobación económica vigente, el vencimiento, las prestaciones elegibles y los recursos ya existentes. No se crea una instancia sólo para reservar crédito mientras se prepara el banco.
+La idoneidad de un soporte remoto se determina para el caso concreto mediante su hardware efectivo, sus interfaces de observación y las condiciones de uso aplicables. El acceso a una plataforma no acredita aislamiento físico, disponibilidad de contadores ni permiso para cualquier prueba.
 
-En AMD, la [documentación de virtualización de uProf](https://docs.amd.com/r/en-US/57368-uProf-user-guide/Virtualization-Support) condiciona las capacidades de observación a los contadores expuestos por el hipervisor. La [oferta de Developer Cloud](https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html) no constituye recepción de esos contadores. Sus condiciones indican además que apagar una instancia no detiene su consumo y que el crédito promocional no cubre todos los servicios auxiliares; la retirada se prepara después de recuperar los resultados necesarios.
+La [documentación de virtualización de AMD uProf](https://docs.amd.com/r/en-US/57368-uProf-user-guide/Virtualization-Support) condiciona las capacidades de observación a los contadores expuestos por el hipervisor. La descripción comercial de una plataforma no constituye recepción de esos contadores.
 
-Las condiciones de uso también delimitan las pruebas posibles. La [FAQ de DigitalOcean](https://www.digitalocean.com/trust/faq) admite determinadas pruebas sobre recursos propios sin perjuicio a terceros; su [política de uso](https://www.digitalocean.com/legal/acceptable-use-policy), revisada el 20 de marzo de 2026, exige consentimiento escrito previo para investigación de seguridad. Esa diferencia impide presumir autorización para un examen adversarial por el mero acceso a una instancia. Las [condiciones de UpCloud](https://upcloud.com/terms-of-service/) prohíben accesos no autorizados, interferencias y elusión de límites; tampoco acreditan por sí mismas aislamiento físico o acceso a contadores.
+Las condiciones de uso delimitan las pruebas posibles. Antes de un ensayo adversarial deben comprobarse las autorizaciones exigidas por el proveedor, el alcance permitido, las prohibiciones de acceso a terceros, interferencia o elusión de límites y las condiciones de aislamiento. El expediente conserva la versión consultada de esas condiciones y su fecha; una página comercial o una respuesta genérica no sustituye la autorización específica que resulte exigible.
 
-La recepción de un soporte requiere conciliar el caso concreto con las condiciones aplicables. Este estudio no envía comunicaciones, no contrata recursos ni autoriza pruebas sobre infraestructura del proveedor o de terceros. La proximidad de la caducidad no modifica los requisitos científicos ni concede permisos de ejecución.
+La recepción de un soporte requiere conciliar el caso concreto con las condiciones aplicables. Esta documentación no concede permisos de ejecución ni autoriza pruebas sobre infraestructura del proveedor o de terceros. Los plazos de disponibilidad no modifican los requisitos científicos del ensayo.
 
 ## Recepción y retorno
 

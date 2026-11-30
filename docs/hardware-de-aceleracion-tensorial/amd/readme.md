@@ -5,8 +5,9 @@ Documentación de dispositivos AMD examinados mediante el Selector del Árbitro 
 | Dispositivo | Clase | Plataforma | Alcance comprobado |
 |---|---|---|---|
 | [EPYC 7B13](epyc-7b13/readme.md) | CPU | Google Cloud | Referencia CPU de OPUS-MT y selección CPU/TPU |
+| [Instinct MI300X VF](instinct-mi300x-vf/readme.md) | GPU | AMD Developer Cloud | 86 productos matriciales GPU exactos; selección CPU/GPU y recuperación del resultado medidas por separado |
 
-El alcance documentado corresponde al procesador EPYC 7B13 y a la configuración de la ficha. La compatibilidad y el rendimiento se determinan para cada dispositivo y operación.
+Cada ficha delimita el dispositivo, la configuración y las operaciones comprobadas. La compatibilidad y el rendimiento se determinan para cada dispositivo y operación.
 
 [Volver al catálogo de hardware](../readme.md).
 

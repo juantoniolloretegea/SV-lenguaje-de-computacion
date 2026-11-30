@@ -5,8 +5,9 @@ Documentación de dispositivos Intel examinados para el Selector del Árbitro - 
 | Dispositivo | Plataforma | Alcance |
 |---|---|---|
 | [Xeon a 2,00 GHz; identificación comercial parcial](xeon-kaggle-20261014/readme.md) | Kaggle | Referencia CPU de Qwen3-8B y tres solicitudes CPU obligatorias |
+| [Xeon Platinum 8568Y+](xeon-platinum-8568y-plus/readme.md) | AMD Developer Cloud | 82 productos matriciales CPU exactos en dos ejecuciones del contraste CPU/MI300X VF |
 
-El registro Xeon conserva el nombre expuesto por la máquina virtual. No identifica un modelo comercial más preciso ni representa toda la familia.
+La ficha de Kaggle conserva el nombre expuesto por la máquina virtual. No identifica un modelo comercial más preciso ni representa toda la familia.
 
 [Volver al catálogo de hardware](../readme.md).
 

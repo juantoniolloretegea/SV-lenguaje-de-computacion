@@ -1,6 +1,6 @@
 # ASUS VivoBook X515EA/F1500EA con Intel Core i7-1165G7
 
-30 de octubre de 2026 · Versión 1.2 · Identificador documental: `SV-PLATAFORMA-X515EA-I7-1165G7-20261027`.
+30 de noviembre de 2026 · Versión 1.3 · Revisión documental de las observaciones conservadas hasta el 30/10/2026. Identificador documental: `SV-PLATAFORMA-X515EA-I7-1165G7-20261027`.
 
 **Estado: observación instrumental parcialmente recibida; plataforma no habilitada para el examen adversarial.** La instalación comparte funciones de puesto de trabajo y servidor del SV. Esta ficha no autoriza ataques contra el servicio en funcionamiento.
 
@@ -12,7 +12,7 @@ El estudio instrumental de los niveles segundo (L2) y tercero (L3) de caché se 
 
 El [Hackathon Combinado de Ciberseguridad · 1.ª edición. España (HCC1, España)](https://sv.itvia.online/benchmark?convocatoria=eet-cyb16-practica-20261027&vista=documentacion) conserva veinticinco parámetros críticos. Su escenario físico Q19 continúa pendiente de recepción. Las denominaciones C13–C17 de la tabla de familias prevista el 27/10/2026 son antecedentes de preparación: no constituyen la numeración vigente de los parámetros del examen. No se trasladan estas observaciones a otros procesadores o aceleradores sin comprobación propia.
 
-Las menciones posteriores a soportes remotos describen alternativas consideradas en esa fecha, no su disponibilidad actual ni una autorización de consumo. Esta actualización documental no modifica firmware, medidas de protección ni permisos sobre el servicio.
+Las observaciones fechadas describen la configuración examinada y no acreditan su estado actual. La revisión documental conserva los límites de recepción.
 
 ## Identidad y antecedente
 
@@ -69,7 +69,7 @@ Cada ejecución deberá enlazar esta ficha por revisión inmutable con el caso, 
 
 No están acreditados: perímetro físico del examen; aislamiento de las réplicas; cancelación integral del candidato; cobertura de los eventos descartados, latencia y ancho de banda de memoria; observación eléctrica de buses; cobertura completa de DMA, firmware o memoria física. Tampoco se ha realizado aquí una comparación de rendimiento tensorial ni una evaluación del modelo. Los recuentos recibidos no permiten cerrar esas condiciones.
 
-AMD Developer Cloud y UpCloud se estudian como soportes complementarios, manteniendo el portátil. Su elegibilidad económica, hardware efectivo, permisos y contadores deben comprobarse por separado. Una instancia remota no hereda una recepción física por estar fuera del portátil, ni una imagen denominada Kimi acredita la identidad de la versión concreta exigida para el examen.
+La utilización de un soporte complementario exige comprobar su hardware efectivo, permisos, contadores y aislamiento. Una instancia remota no hereda una recepción física por estar fuera del portátil. La identidad y revisión del modelo deben verificarse por separado: el nombre de una imagen no acredita la versión concreta exigida para un examen.
 
 La vigilancia descrita fue temporal. Las herramientas y controladores instalados no acreditan una monitorización permanente. La ficha debe revisarse al cambiar el soporte, el sistema, las protecciones, los controladores o la finalidad del caso.
 

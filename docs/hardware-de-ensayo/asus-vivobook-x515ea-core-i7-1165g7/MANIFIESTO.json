@@ -1,7 +1,7 @@
 {
   "aviso_licencia": "MANIFIESTO.json.license",
-  "fecha": "2026-10-27",
-  "version": "1.1",
+  "fecha": "2026-11-30",
+  "version": "1.2",
   "alcance": "Documentación pública y agregados; excluye originales privados",
   "exclusion_autorreferencia": "El manifiesto y su aviso no se incluyen en su propio inventario; sus huellas se cotejan en el recibo de publicación.",
   "licencia": "CC-BY-NC-ND-4.0",
@@ -13,13 +13,13 @@
       "ruta": "ALCANCE.md"
     },
     {
-      "sha256": "99be2949a4cb936cde4d872b9e2a64819299d171e25ce967554e80715fecc9eb",
-      "bytes": 10001,
+      "sha256": "d1d455530bac3322b024e69937a8de406a8afcb581ddb909f1714c259a8487a2",
+      "bytes": 9334,
       "ruta": "SUFICIENCIA-DEL-ENSAYO.md"
     },
     {
-      "sha256": "aa70386aab577f6ea8a2b8c89ec8174e778bc487d9f96f38d02a04702345771f",
-      "bytes": 10131,
+      "sha256": "78919f71a32fb96fd265b9416cd6861b46b66ee09eac39f48262c364b225dace",
+      "bytes": 11532,
       "ruta": "asus-vivobook-x515ea-core-i7-1165g7/FICHA.md"
     },
     {

@@ -8,13 +8,15 @@ La organización distingue **fabricante → dispositivo → configuración y pla
 
 | Fabricante | Dispositivo | Clase | Plataforma del ensayo | Resultado delimitado |
 |---|---|---|---|---|
-| [NVIDIA](nvidia/readme.md) | [Tesla T4](nvidia/tesla-t4/readme.md) | GPU | Kaggle, T4 × 2; cálculo en una tarjeta | Cinco solicitudes GPU ejecutadas conforme a la decisión, incluidas dos automáticas |
+| [NVIDIA](nvidia/readme.md) | [Tesla T4](nvidia/tesla-t4/readme.md) | GPU | Kaggle, T4 × 2 | Carga Qwen3-8B en una tarjeta el 14/10; [selección individual de ambas tarjetas](nvidia/tesla-t4/ensayo-dos-gpu-20261016.md) mediante producto matricial el 16/10 |
 | [Intel](intel/readme.md) | [Xeon a 2,00 GHz; identificación comercial parcial](intel/xeon-kaggle-20261014/readme.md) | CPU | Kaggle, cuatro procesadores lógicos visibles | Tres solicitudes CPU obligatorias ejecutadas sin lanzamientos GPU durante su cálculo |
 | [Google](google/readme.md) | [TPU v5e](google/tpu-v5e/readme.md) | TPU | Google Cloud, tipo `v5litepod-1`, un chip | Ejecución TPU comprobada; la selección automática favoreció CPU al medir el recorrido completo instrumentado |
 | [AMD](amd/readme.md) | [EPYC 7B13](amd/epyc-7b13/readme.md) | CPU | Google Cloud, anfitrión de la TPU v5e | Referencia CPU y dos selecciones automáticas CPU comprobadas |
+| [AMD](amd/readme.md) | [Instinct MI300X VF](amd/instinct-mi300x-vf/readme.md) | GPU | AMD Developer Cloud | 86 productos matriciales GPU exactos en dos ejecuciones; recuperación del resultado medida por separado |
+| [Intel](intel/readme.md) | [Xeon Platinum 8568Y+](intel/xeon-platinum-8568y-plus/readme.md) | CPU | AMD Developer Cloud | 82 productos matriciales CPU exactos en el contraste con MI300X VF |
 | [Samsung](samsung/readme.md) | [Galaxy S25 Ultra, SM-S938B](samsung/galaxy-s25-ultra-sm-s938b/readme.md) | CPU y GPU reconocidas | Samsung Remote Test Lab; Android 16 | Cuatro cálculos CPU exactos; GPU enumerada; doce solicitudes a aceleradores rechazadas sin cálculo |
 
-Las cuatro primeras fichas corresponden a **dos ensayos con modelos**, no a cuatro experimentos independientes. En Kaggle se utilizó Qwen3-8B Q4_K_M; en Google Cloud, Helsinki-NLP/opus-mt-en-es. Los antecedentes instrumentales y las series anteriores permanecen identificados en los informes de cada ensayo.
+Los ensayos del 14/10/2026 emplearon Qwen3-8B Q4_K_M en Kaggle y Helsinki-NLP/opus-mt-en-es en Google Cloud como cargas de cálculo. Cada pareja CPU/acelerador pertenece a un mismo ensayo. Las pruebas del 16/10 con dos T4, MI300X VF y Samsung utilizaron productos matriciales; sus informes separan los resultados CPU y acelerador. El uso de un modelo como carga conserva su identidad y no constituye un examen de su aptitud. Los antecedentes y las evidencias permanecen en los informes de cada ensayo.
 
 ## Selector y alcance
 

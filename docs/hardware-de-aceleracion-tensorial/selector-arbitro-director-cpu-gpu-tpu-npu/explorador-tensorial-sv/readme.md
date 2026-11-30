@@ -8,7 +8,7 @@ El Árbitro - Director conserva la admisión y el gobierno de la actuación; el 
 
 ## Aplicación
 
-La exploración se realiza en el entorno que ejecutará la operación. Helsinki-NLP/opus-mt-en-es, como traductor administrado por el Gestor documental, corresponde al nodo 1, aunque su traducción acompañe una consulta dirigida a otro nodo. Una API externa no expone por ello el hardware de inferencia de su proveedor.
+La exploración se realiza en el entorno que ejecutará la operación. Helsinki-NLP/opus-mt-en-es es un traductor auxiliar administrado por el Gestor documental: sus operaciones están sujetas a selección de hardware, pero esa función auxiliar no lo incorpora a los nodos de inferencia experta del SV. La [clasificación funcional de modelos](https://github.com/juantoniolloretegea/SV-motor/blob/9c6390848d6305d76667d07c16e0bf0389772b60/laboratorio/ensayo-ia-y-observabilidad/modelos-de-ia/README.md) delimita esta distinción. Una API externa no expone por ello el hardware de inferencia de su proveedor.
 
 ## Consultas implementadas
 
@@ -47,6 +47,10 @@ Los [resultados de comprobación](evidencias/pruebas.json) distinguen los 23 cas
 La integración del nuevo inventario con una inferencia acelerada, la atribución física por petición y el gobierno integral del Árbitro - Director permanecen sin comprobar conjuntamente. Los resultados de otros adaptadores no acreditan esa integración.
 
 La reconsulta no reserva el recurso ni impide un cambio posterior. Tampoco acredita aislamiento frente a código malicioso del propio proceso, identidad física atestada, cancelación de una llamada de controlador bloqueada ni coordinación entre varios procesos. La memoria compartida de una GPU integrada no se inventa cuando la interfaz no la proporciona. Estas condiciones delimitan el uso de la versión 0.1.
+
+## Ensayos posteriores
+
+Los ensayos del 16/10/2026 documentan realizaciones posteriores del Explorador con [dos NVIDIA T4](../../nvidia/tesla-t4/ensayo-dos-gpu-20261016.md), [AMD Instinct MI300X VF](../../amd/instinct-mi300x-vf/readme.md) y [Samsung SM-S938B](../../samsung/galaxy-s25-ultra-sm-s938b/readme.md). Cada informe conserva sus fuentes y distingue identificación, selección y cálculo realmente comprobados. Las pruebas y límites de la versión 0.1 descritos arriba conservan su alcance original.
 
 ## Código y reproducción
 

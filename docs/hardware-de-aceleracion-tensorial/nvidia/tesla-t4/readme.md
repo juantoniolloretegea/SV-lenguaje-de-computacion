@@ -53,6 +53,10 @@ La auditoría relacionó doce funciones con los programas PTX y sus lanzamientos
 
 Es una comprobación breve de ejecución y cumplimiento de políticas. No demuestra saturación prolongada, concurrencia, migración entre GPU ni aptitud científica de Qwen.
 
+## Ensayo posterior con dos dispositivos
+
+El [ensayo del 16 de octubre de 2026](ensayo-dos-gpu-20261016.md) comprobó la identidad y selección individual de dos T4 mediante productos matriciales definidos en Rust. Conserva 120 resultados exactos entre CPU, GPU 0 y GPU 1, con treinta decisiones del Selector y telemetría separada. Es un ensayo de hardware con su propia configuración y evidencia.
+
 [Volver a NVIDIA](../readme.md).
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
