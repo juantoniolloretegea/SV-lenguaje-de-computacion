@@ -13,6 +13,10 @@ Cada ficha delimita el dispositivo, la configuración y las operaciones comproba
 
 [Ryzen AI Max+ PRO 395](ryzen-ai-max-plus-pro-395/readme.md): CPU, GPU integrada Radeon 8060S y unidad de procesamiento neuronal (NPU).
 
+- [Radeon 780M y Ryzen 9 7940HS](radeon-780m/readme.md): unidad central de procesamiento (CPU) y unidad de procesamiento gráfico integrada (iGPU) Radeon 780M.
+- [Radeon 890M y Ryzen AI 9 HX 370](radeon-890m/readme.md): unidad central de procesamiento (CPU) y unidad de procesamiento gráfico integrada (iGPU) Radeon 890M.
+- [Radeon AI PRO R9700](radeon-ai-pro-r9700/readme.md): unidad de procesamiento gráfico (GPU) dedicada.
+
 Datos de la prueba reservados por un periodo de 60 días
 
 [Volver al catálogo de hardware](../readme.md).

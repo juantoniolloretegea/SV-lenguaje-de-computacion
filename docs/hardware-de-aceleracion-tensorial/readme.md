@@ -23,6 +23,9 @@ Los ensayos del 14/10/2026 emplearon Qwen3-8B Q4_K_M en Kaggle y Helsinki-NLP/op
 | Fabricante | Dispositivo | Componentes | Estado |
 |---|---|---|---|
 | [AMD](amd/readme.md) | [Ryzen AI Max+ PRO 395](amd/ryzen-ai-max-plus-pro-395/readme.md) | CPU, GPU integrada Radeon 8060S y NPU | En evaluación |
+| [AMD](amd/readme.md) | [Radeon 780M y Ryzen 9 7940HS](amd/radeon-780m/readme.md) | Unidad central de procesamiento (CPU) y unidad de procesamiento gráfico integrada (iGPU) Radeon 780M | En evaluación |
+| [AMD](amd/readme.md) | [Radeon 890M y Ryzen AI 9 HX 370](amd/radeon-890m/readme.md) | Unidad central de procesamiento (CPU) y unidad de procesamiento gráfico integrada (iGPU) Radeon 890M | En evaluación |
+| [AMD](amd/readme.md) | [Radeon AI PRO R9700](amd/radeon-ai-pro-r9700/readme.md) | Unidad de procesamiento gráfico (GPU) dedicada | En evaluación |
 
 Datos de la prueba reservados por un periodo de 60 días
 
