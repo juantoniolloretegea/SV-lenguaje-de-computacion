@@ -18,6 +18,14 @@ La organización distingue **fabricante → dispositivo → configuración y pla
 
 Los ensayos del 14/10/2026 emplearon Qwen3-8B Q4_K_M en Kaggle y Helsinki-NLP/opus-mt-en-es en Google Cloud como cargas de cálculo. Cada pareja CPU/acelerador pertenece a un mismo ensayo. Las pruebas del 16/10 con dos T4, MI300X VF y Samsung utilizaron productos matriciales; sus informes separan los resultados CPU y acelerador. El uso de un modelo como carga conserva su identidad y no constituye un examen de su aptitud. Los antecedentes y las evidencias permanecen en los informes de cada ensayo.
 
+## Hardware en evaluación
+
+| Fabricante | Dispositivo | Componentes | Estado |
+|---|---|---|---|
+| [AMD](amd/readme.md) | [Ryzen AI Max+ PRO 395](amd/ryzen-ai-max-plus-pro-395/readme.md) | CPU, GPU integrada Radeon 8060S y NPU | En evaluación |
+
+Datos de la prueba reservados por un periodo de 60 días
+
 ## Selector y alcance
 
 La carpeta del [Selector del Árbitro - Director CPU/GPU/TPU/NPU](selector-arbitro-director-cpu-gpu-tpu-npu/readme.md) describe su función, los criterios comprobados y las fuentes Rust utilizadas. La observación del hardware, la decisión y la ejecución tienen funciones diferenciadas; la mera presencia de un acelerador no demuestra que haya calculado una solicitud.
