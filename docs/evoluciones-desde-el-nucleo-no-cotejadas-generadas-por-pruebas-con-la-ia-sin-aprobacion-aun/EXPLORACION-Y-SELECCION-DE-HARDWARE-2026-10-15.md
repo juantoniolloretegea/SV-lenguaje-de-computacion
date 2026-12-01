@@ -33,6 +33,7 @@ La existencia de una entrada protegida de ejecución permite preparar un adaptad
 Estas necesidades no prescriben una ampliación semántica. Cada una debe asignarse al núcleo, a la frontera o al soporte competente. Si un contrato vigente resulta insuficiente, el caso concreto, su evidencia y su condición de recepción se someterán a la autoridad del núcleo; no se relajará el contrato para obtener una ejecución.
 
 La integración de recursos de cálculo tampoco altera la interpretación del Lenguaje Basado en Imágenes (LBI), sus células o sus potenciales. Una eventual aceleración de una operación del LBI requerirá equivalencia en el alcance constituido; una tolerancia instrumental ajena no autoriza a cambiar sus resultados.
+
 ---
 
 © 2026 Juan Antonio Lloret Egea. Algunos derechos reservados. | ORCID: 0000-0002-6634-3351 | Instituto Tecnológico Virtual de la Inteligencia Artificial para el Español™ (ITVIA) | IA eñ™ – La Biblia de la IA™ | ISSN 2695-6411 | Licencia Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (CC BY-NC-ND 4.0).
